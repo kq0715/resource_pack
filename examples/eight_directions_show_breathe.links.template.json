@@ -1,0 +1,70 @@
+{
+  "walk_front": [
+    "https://example.com/walk_front_1.webp",
+    "https://example.com/walk_front_2.webp",
+    "https://example.com/walk_front_3.webp",
+    "https://example.com/walk_front_4.webp"
+  ],
+  "walk_back": [
+    "https://example.com/walk_back_1.webp",
+    "https://example.com/walk_back_2.webp",
+    "https://example.com/walk_back_3.webp",
+    "https://example.com/walk_back_4.webp"
+  ],
+  "walk_left_45": [
+    "https://example.com/walk_left_45_1.webp",
+    "https://example.com/walk_left_45_2.webp",
+    "https://example.com/walk_left_45_3.webp",
+    "https://example.com/walk_left_45_4.webp"
+  ],
+  "walk_left_90": [
+    "https://example.com/walk_left_90_1.webp",
+    "https://example.com/walk_left_90_2.webp",
+    "https://example.com/walk_left_90_3.webp",
+    "https://example.com/walk_left_90_4.webp"
+  ],
+  "walk_left_135": [
+    "https://example.com/walk_left_135_1.webp",
+    "https://example.com/walk_left_135_2.webp",
+    "https://example.com/walk_left_135_3.webp",
+    "https://example.com/walk_left_135_4.webp"
+  ],
+  "walk_right_45": [
+    "https://example.com/walk_right_45_1.webp",
+    "https://example.com/walk_right_45_2.webp",
+    "https://example.com/walk_right_45_3.webp",
+    "https://example.com/walk_right_45_4.webp"
+  ],
+  "walk_right_90": [
+    "https://example.com/walk_right_90_1.webp",
+    "https://example.com/walk_right_90_2.webp",
+    "https://example.com/walk_right_90_3.webp",
+    "https://example.com/walk_right_90_4.webp"
+  ],
+  "walk_right_135": [
+    "https://example.com/walk_right_135_1.webp",
+    "https://example.com/walk_right_135_2.webp",
+    "https://example.com/walk_right_135_3.webp",
+    "https://example.com/walk_right_135_4.webp"
+  ],
+  "breathe": [
+    "https://example.com/breathe_1.webp",
+    "https://example.com/breathe_2.webp",
+    "https://example.com/breathe_3.webp",
+    "https://example.com/breathe_4.webp"
+  ],
+  "show": [
+    "https://example.com/show_1.webp",
+    "https://example.com/show_2.webp",
+    "https://example.com/show_3.webp",
+    "https://example.com/show_4.webp",
+    "https://example.com/show_5.webp",
+    "https://example.com/show_6.webp",
+    "https://example.com/show_7.webp",
+    "https://example.com/show_8.webp",
+    "https://example.com/show_9.webp",
+    "https://example.com/show_10.webp",
+    "https://example.com/show_11.webp",
+    "https://example.com/show_12.webp"
+  ]
+}
